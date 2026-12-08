@@ -26,3 +26,9 @@ This analysis covers one deposited run. It evaluates angular-window modulation a
 ## Data and credit
 
 The 100 measurements are from Gabriel Clarke, Chris Ablitt, John Daniels, Stefano Checchia and Mark S. Senn, *Journal of Applied Crystallography* **54**, 533–540 (2021). The source deposit is CC BY 4.0. The included input assembles the original angle and intensity columns into a single array. The Fourier analysis, shared-profile comparison and figure are the contributions of this repository. [Paper](https://doi.org/10.1107/S1600576721001096) · [Versioned data](https://doi.org/10.6084/m9.figshare.13607615.v1) · [License](https://creativecommons.org/licenses/by/4.0/)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The diffraction measurements in `data/field-run.npz` retain the source deposit's CC BY 4.0 license.
