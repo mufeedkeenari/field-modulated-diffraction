@@ -1,10 +1,10 @@
 # What can a field-modulated diffraction peak tell us?
 
-I wanted to see how much of a periodic powder diffraction signal survives a change in how the background is modeled. This study revisits one published electric-field run on a layered ferroelectric, using 100 measured scans and the authors’ nominal reflection windows.
+A peak can move through a fixed angular window as an electric field cycles. How much of the apparent intensity modulation survives a correction for that motion? For 100 published powder scans of a layered ferroelectric, I fitted the shared background, peak scale and angular shift outside six reflection windows, then measured the modulation inside them again.
 
 ![Measured angle profile, repeatable cycle modulation, and sensitivity of six windows to shared profile corrections](docs/diffraction.png)
 
-The window around the nominal **(524)** angle showed a repeatable modulation. Its harmonic amplitude was **0.875%** of mean window intensity before correction and **0.049%** after fitting shared profile changes outside the windows. The corresponding cross-cycle residuals were about **0.084%** and **0.015%**. This shows the sensitivity of a window measurement to the correction; it does not establish where the shared changes come from.
+The window around the nominal **(524)** angle showed a repeatable modulation. Its harmonic amplitude was **0.875%** of mean window intensity before correction and **0.049%** after fitting shared profile changes outside the windows. The corresponding cross-cycle residuals were about **0.084%** and **0.015%**. The size of the inferred modulation depends on the correction. The source of the shared profile changes remains open.
 
 ## Reproduce the figures
 
